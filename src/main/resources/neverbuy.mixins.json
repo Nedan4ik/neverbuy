@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.nedan.neverbuy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinText"
+  ],
+  "client": [
+    "MixinChatHud",
+    "MixinClientPlayerEntity",
+    "MixinInGameHud",
+    "MixinKeyboard",
+    "MixinTitleScreen",
+    "accessor.HandledScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

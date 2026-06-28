@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "spookybuy",
+  "version": "${version}",
+  "name": "spookybuy",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/neverbuy/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "ru.nedan.neverbuy.NeverBuy"
+    ]
+  },
+  "mixins": [
+    "neverbuy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
