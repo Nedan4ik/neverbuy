@@ -28,7 +28,7 @@ public class ConnectionMod extends Mod {
     public void preLoad(MinecraftClient client, NeverBuy clientInstance) {
         super.preLoad(client, clientInstance);
 
-        connection = new Connection("ws://localhost:8080");
+        connection = new Connection("ws://5.83.140.203:25932");
 
         connection.addListener(
                 packet -> client.execute(() -> {
